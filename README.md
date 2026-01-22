@@ -1,4 +1,4 @@
-```md
+
 # NLP → SQL Agent (FastAPI + LangChain + LangGraph + Gemini 2.5 Flash)
 
 An AI-powered backend service that converts **natural language questions** into **safe SQL SELECT queries** and returns answers from an **EdTech** database.
