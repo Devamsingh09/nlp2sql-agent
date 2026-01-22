@@ -278,6 +278,3 @@ kubectl apply -f k8s-pod.yaml
 
 ---
 
-```
-::contentReference[oaicite:0]{index=0}
-```
